@@ -1,0 +1,11 @@
+[
+  {"job-name": "Программист Python", "salary": 150000},
+  {"job-name": "программист python", "salary": 140000},
+  {"job-name": "Программист C++", "salary": 160000},
+  {"job-name": "Аналитик данных", "salary": 130000},
+  {"job-name": "Программист Java", "salary": 170000},
+  {"job-name": "программист c++", "salary": 155000},
+  {"job-name": "Тестировщик ПО", "salary": 110000},
+  {"job-name": "Программист Go", "salary": 180000},
+  {"job-name": "Менеджер проектов", "salary": 145000}
+]
